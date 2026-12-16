@@ -5,14 +5,14 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Flügel Cervejaria</title>
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#060a3a">
+<meta name="theme-color" content="#03061f">
 <meta name="description" content="Brewpub em Mamborê, Paraná. Cerveja própria, burgers e porções feitos na casa. Quarta a sábado, a partir das 18h30.">
-<link rel="icon" href="fotos/logo.webp">
+<link rel="icon" href="fotos/logo-vermelha.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Zilla+Slab:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--navy:#060a3a;--deep:#03061f;--blue:#0b1de0;--gold:#f0b429;--red:#ff3347;--paper:#f6ecd6;--ink:#1a1430;--soft:#c9cff5;--g:max(5vw,20px)}
+:root{color-scheme:dark;--navy:#080b2b;--deep:#03061f;--gold:#e8d0ae;--red:#e41f26;--btn:#d01a23;--paper:#f6ecd6;--ink:#1a1430;--soft:#d6cfdb;--g:max(5vw,20px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:74px}
 body{margin:0;background:var(--navy);color:#fff;font:400 18px/1.5 'Zilla Slab',Rockwell,Georgia,serif;overflow-x:clip}
@@ -24,17 +24,17 @@ h3{font:400 28px/1.15 Anton,Impact,sans-serif}
 a{color:inherit}
 .band{padding:clamp(60px,8vw,116px) var(--g)}
 .in{max-width:1240px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border:2px solid var(--gold);border-radius:6px;background:var(--gold);color:var(--ink);font:700 18px/1.2 'Zilla Slab',serif;text-decoration:none;cursor:pointer;transition:background .15s}
-.btn:hover{background:#ffcb52;border-color:#ffcb52}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border:2px solid var(--btn);border-radius:6px;background:var(--btn);color:#fff;font:700 18px/1.2 'Zilla Slab',serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#ee2c35;border-color:#ee2c35}
 .btn.line{background:#03061fa6;color:#fff;border-color:#fff}.btn.line:hover{background:#fff;color:var(--ink)}
 :focus-visible{outline:3px solid #fff;outline-offset:3px}
 .head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px 60px;align-items:end;margin-bottom:48px}
 .head p{font-size:20px;max-width:46ch}
 
 .demo{background:var(--deep);color:var(--soft);font-size:15px;line-height:1.3;text-align:center;padding:7px var(--g)}
-header{position:sticky;top:0;z-index:5;background:var(--navy);padding:8px var(--g)}
+header{position:sticky;top:0;z-index:5;background:var(--deep);padding:5px var(--g)}
 header .in{display:flex;align-items:center;gap:28px}
-header .logo{margin-right:auto}header .logo img{height:50px;width:auto}
+header .logo{margin-right:auto}header .logo img{height:58px;width:auto}
 header nav{display:flex;gap:26px}
 header nav a{text-decoration:none;font-weight:600;padding:12px 0}header nav a:hover{color:var(--gold)}
 header .btn{min-height:44px;padding:8px 18px;font-size:17px}
@@ -47,19 +47,20 @@ header .btn{min-height:44px;padding:8px 18px;font-size:17px}
 .hero p{font-size:clamp(19px,1.7vw,23px);margin:14px auto 24px;max-width:34em}
 .acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:0!important}
 
-.facts{background:var(--deep);padding:8px var(--g) 44px}
+.facts{background:var(--deep);padding:clamp(28px,4vw,56px) var(--g) clamp(48px,5vw,72px)}
+.facts>img{width:min(560px,88vw);height:auto;margin:0 auto 34px}
 .facts ul{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px;text-align:center}
 .facts b{display:block;font:400 34px/1.2 Anton,Impact,sans-serif;color:var(--gold)}
 
-.beers{background:var(--blue)}
+.beers{background:var(--navy)}
 .taps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
 .taps img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:6px;margin-bottom:22px}
 .taps p{margin:8px 0 16px;max-width:38ch}
 .taps dl div{display:grid;grid-template-columns:112px 1fr 58px;gap:12px;align-items:center;padding:4px 0;font-weight:600}
 .taps dd.n{text-align:right;font-weight:700}
-.bar{height:10px;background:#0612a0;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+.bar{height:10px;background:#3a1226;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
 
-.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--deep)}
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:#a9131b}
 .maker img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 30%}
 .maker div{align-self:center;padding:60px var(--g) 60px clamp(28px,5vw,90px)}
 .maker p{font-size:20px;margin-top:20px;max-width:42ch}
@@ -69,10 +70,10 @@ header .btn{min-height:44px;padding:8px 18px;font-size:17px}
 .wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
 .wall figure{background:var(--paper);color:var(--ink);border:12px solid #1b100b;box-shadow:0 12px 0 -2px #2a0d07;padding:14px 14px 18px;display:flex;flex-direction:column}
 .wall img{width:100%;flex:1;height:0;min-height:190px;object-fit:cover}
-.wall b{display:block;font:400 34px/1.1 Anton,Impact,sans-serif;color:#0a18b0;margin:16px 0 6px}
+.wall b{display:block;font:400 34px/1.1 Anton,Impact,sans-serif;color:#c4161f;margin:16px 0 6px}
 .wall figcaption{font-size:17px;line-height:1.42}
 .wall .big{grid-column:3/5;grid-row:1/3}
-.wall .big img{min-height:420px;object-position:50% 100%}
+.wall .big img{min-height:420px;aspect-ratio:1100/1457;object-position:50% 100%}
 .wall .big b{font-size:52px}.wall .big figcaption{font-size:19px}
 .trip{margin-top:44px}
 .trip ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:20px}
@@ -80,14 +81,14 @@ header .btn{min-height:44px;padding:8px 18px;font-size:17px}
 
 .star{position:relative;background:#0b1a14;display:flex;align-items:flex-end;min-height:min(86vh,800px);overflow:hidden}
 .star img{position:absolute;inset:0;width:100%;height:calc(100% - 2px);object-fit:cover;object-position:50% 22%}
-.star::after{content:"";position:absolute;inset:62% 0 -1px;background:linear-gradient(#060a3a00,#060a3ad9 62%,#060a3a)}
+.star::after{content:"";position:absolute;inset:62% 0 -1px;background:linear-gradient(#080b2b00,#080b2bd9 62%,#080b2b)}
 .star .in{position:relative;z-index:1;width:100%;display:flex;flex-wrap:wrap;gap:8px 40px;align-items:flex-end;justify-content:space-between;padding:0 var(--g) 30px;max-width:calc(1240px + 2*var(--g))}
 .star p{font-size:20px;max-width:36ch}
 
 .menu{background:var(--navy);padding-top:56px}
 .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
-.tabs button{min-height:48px;padding:8px 22px;border:2px solid #4b58e8;border-radius:6px;background:none;color:#fff;font:400 20px/1.2 Anton,Impact,sans-serif;cursor:pointer}
-.tabs button:hover{border-color:#fff}.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#22000a}
+.tabs button{min-height:48px;padding:8px 22px;border:2px solid #a33a48;border-radius:6px;background:none;color:#fff;font:400 20px/1.2 Anton,Impact,sans-serif;cursor:pointer}
+.tabs button:hover{border-color:#fff}.tabs button[aria-pressed=true]{background:var(--btn);border-color:var(--btn);color:#fff}
 .menu h2{margin-bottom:28px}
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
 .cards img{width:100%;aspect-ratio:16/13;object-fit:cover;border-radius:6px;margin-bottom:14px}
@@ -96,7 +97,7 @@ header .btn{min-height:44px;padding:8px 18px;font-size:17px}
 .it strong{font-size:22px;line-height:1.25}.it span{font-weight:700;font-size:22px;line-height:1.25;color:var(--gold);white-space:nowrap}
 .it small{grid-column:1/-1;font-size:17px;color:var(--soft);max-width:52ch}
 .list{columns:2;column-gap:56px;margin-top:34px}
-.list .it{break-inside:avoid;padding:14px 0;border-bottom:1px solid #2b34a0}
+.list .it{break-inside:avoid;padding:14px 0;border-bottom:1px solid #3d2440}
 .note{font-size:16px;color:var(--soft);margin-top:26px}
 
 .place{background:var(--deep)}
@@ -107,17 +108,17 @@ header .btn{min-height:44px;padding:8px 18px;font-size:17px}
 .mosaic figure:nth-child(4){grid-column:1;grid-row:2}
 .mosaic figcaption{position:absolute;inset:auto 0 0;padding:40px 18px 12px;background:linear-gradient(#03061f00,#03061fe6);font-weight:600}
 
-.visit{background:var(--gold);color:var(--ink)}
+.visit{background:#a9131b}
 .visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 72px;align-items:start}
 .visit dl{margin-top:26px}.visit dt{font-weight:700}.visit dd{margin-bottom:18px;font-size:21px}
-form{background:var(--navy);color:#fff;border-radius:8px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form{background:var(--deep);color:#fff;border-radius:8px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 form h3,form .btn,form p,form .full{grid-column:1/-1}
 label{display:grid;gap:6px;font-weight:600}
-input,select{width:100%;min-height:50px;padding:8px 14px;border:2px solid #4b58e8;border-radius:6px;background:var(--deep);color:#fff;font:500 18px 'Zilla Slab',serif}
+input,select{width:100%;min-height:50px;padding:8px 14px;border:2px solid #a33a48;border-radius:6px;background:#0d1136;color:#fff;font:500 18px 'Zilla Slab',serif}
 form p{font-size:16px;color:var(--soft)}
 footer{background:var(--deep);padding:44px var(--g)}
-footer .in{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center}
-footer img{width:200px;height:auto;margin-right:auto}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 36px;align-items:center;justify-content:center;text-align:center}
+footer img{width:260px;height:auto;margin:0 calc(50% - 130px) 10px}
 footer p{flex-basis:100%;font-size:16px;color:var(--soft);margin-top:10px}
 footer a{display:inline-block;padding:10px 0}
 
@@ -150,7 +151,7 @@ footer a{display:inline-block;padding:10px 0}
 <body>
 <p class="demo">Demonstração de site. Não é o site oficial da Flügel.</p>
 <header><div class="in">
- <a class="logo" href="#topo"><img src="fotos/logo.webp" width="654" height="274" alt="Flügel Cervejaria, início"></a>
+ <a class="logo" href="#topo"><img src="fotos/logo-vermelha.webp" width="760" height="370" alt="Flügel Cervejaria, início"></a>
  <nav aria-label="Principal"><a href="#cervejas">Cervejas</a><a href="#casa">História</a><a href="#cardapio">Cardápio</a><a href="#ambiente">Ambiente</a></nav>
  <a class="btn" href="#reserva">Reservar mesa</a>
 </div></header>
@@ -162,7 +163,7 @@ footer a{display:inline-block;padding:10px 0}
  <p>Cerveja própria, pão da casa e burger na grelha, em Mamborê.</p>
  <div class="acts"><a class="btn" href="#reserva">Reservar mesa</a><a class="btn line" href="#cardapio">Ver o cardápio</a></div></div>
 </section>
-<section class="facts" aria-label="Resumo"><ul>
+<section class="facts" aria-label="Resumo"><img src="fotos/logo-vermelha.webp" width="760" height="370" alt=""><ul>
  <li><b>4,8 no Google</b>em 145 avaliações</li>
  <li><b>Desde 2015</b>fazendo cerveja aqui</li>
  <li><b id="now">Quarta a sábado</b>a partir das 18h30</li>
@@ -174,7 +175,7 @@ footer a{display:inline-block;padding:10px 0}
 </div></section>
 
 <section class="maker">
- <img loading="lazy" src="fotos/cervejeiro.webp" alt="Cervejeiro da Flügel sorrindo, com um copo de cerveja em cada mão, na frente dos tanques">
+ <img loading="lazy" src="fotos/cervejeiro.webp" width="1177" height="1177" alt="Cervejeiro da Flügel sorrindo, com um copo de cerveja em cada mão, na frente dos tanques">
  <div><h2>Do tanque para a sua mão</h2><p>Repare na janela atrás do balcão: é ali que ficam os tanques. A receita é pensada, brassada e servida debaixo do mesmo teto.</p><p>Ficou entre dois copos? Pergunte para quem faz.</p></div>
 </section>
 
@@ -183,7 +184,7 @@ footer a{display:inline-block;padding:10px 0}
  <div class="wall">
   <figure><img loading="lazy" src="fotos/tanques.webp" alt="Primeiros equipamentos de inox da cervejaria"><figcaption><b>2016</b>Um ano depois das primeiras receitas, chegam os equipamentos de inox.</figcaption></figure>
   <figure><img loading="lazy" src="fotos/casa-antes.webp" alt="Casa de madeira antiga antes da restauração, com tábuas empilhadas na frente"><figcaption><b>Abril de 2018</b>A casa como estava, com as tábuas antigas empilhadas no quintal.</figcaption></figure>
-  <figure class="big"><img loading="lazy" src="fotos/casa-hoje.webp" alt="Fachada da Flügel restaurada, com um Fusca azul estacionado na frente"><figcaption><b>A Flügel é daqui</b>E aqui é a nossa casa. Pode entrar.</figcaption></figure>
+  <figure class="big"><img loading="lazy" src="fotos/casa-hoje.webp" width="1100" height="1457" alt="Fachada da Flügel restaurada, com um Fusca azul estacionado na frente"><figcaption><b>A Flügel é daqui</b>E aqui é a nossa casa. Pode entrar.</figcaption></figure>
   <figure><img loading="lazy" src="fotos/obra.webp" alt="Casa em obras, com terra vermelha na frente"><figcaption><b>Maio de 2018</b>Parede por parede, na terra vermelha de Mamborê.</figcaption></figure>
   <figure><img loading="lazy" src="fotos/nuremberg.webp" alt="Pessoa de costas com a camisa da Flügel em Nuremberg, na Alemanha"><figcaption><b>2019</b>A asa pousa em Nuremberg. Flügel, em alemão, é “asa”.</figcaption></figure>
  </div>
@@ -231,7 +232,7 @@ footer a{display:inline-block;padding:10px 0}
 </div></section>
 </main>
 
-<footer><div class="in"><img src="fotos/logo.webp" width="654" height="274" alt="Flügel Cervejaria">
+<footer><div class="in"><img src="fotos/logo-vermelha.webp" width="760" height="370" alt="Flügel Cervejaria">
  <a href="https://www.instagram.com/flugelcervejaria/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/flugelcervejaria/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/5544997018926" target="_blank" rel="noopener">WhatsApp</a>
  <p>Beba com moderação. Venda proibida para menores de 18 anos.<br>Prévia de apresentação, ainda não é o site oficial. Fotos dos perfis da Flügel no Instagram e no Google. Cardápio publicado no início de 2026 e nota do Google em dezembro de 2026.</p>
 </div></footer>
