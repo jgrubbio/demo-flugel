@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flügel Cervejaria</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#060a3a">
+<meta name="description" content="Brewpub em Mamborê, Paraná. Cerveja própria, burgers e porções feitos na casa. Quarta a sábado, a partir das 18h30.">
+<link rel="icon" href="fotos/logo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Zilla+Slab:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--navy:#060a3a;--deep:#03061f;--blue:#0b1de0;--gold:#f0b429;--red:#ff3347;--paper:#f6ecd6;--ink:#1a1430;--soft:#c9cff5;--g:max(5vw,20px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:74px}
+body{margin:0;background:var(--navy);color:#fff;font:400 18px/1.5 'Zilla Slab',Rockwell,Georgia,serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+img{display:block;max-width:100%}
+h1,h2{font:400 clamp(44px,7vw,96px)/1.04 Anton,Impact,'Arial Narrow',sans-serif;text-wrap:balance}
+h2{font-size:clamp(38px,5vw,64px)}
+h3{font:400 28px/1.15 Anton,Impact,sans-serif}
+a{color:inherit}
+.band{padding:clamp(60px,8vw,116px) var(--g)}
+.in{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:10px 26px;border:2px solid var(--gold);border-radius:6px;background:var(--gold);color:var(--ink);font:700 18px/1.2 'Zilla Slab',serif;text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#ffcb52;border-color:#ffcb52}
+.btn.line{background:#03061fa6;color:#fff;border-color:#fff}.btn.line:hover{background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.head{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px 60px;align-items:end;margin-bottom:48px}
+.head p{font-size:20px;max-width:46ch}
+
+.demo{background:var(--deep);color:var(--soft);font-size:15px;line-height:1.3;text-align:center;padding:7px var(--g)}
+header{position:sticky;top:0;z-index:5;background:var(--navy);padding:8px var(--g)}
+header .in{display:flex;align-items:center;gap:28px}
+header .logo{margin-right:auto}header .logo img{height:50px;width:auto}
+header nav{display:flex;gap:26px}
+header nav a{text-decoration:none;font-weight:600;padding:12px 0}header nav a:hover{color:var(--gold)}
+header .btn{min-height:44px;padding:8px 18px;font-size:17px}
+
+.hero{position:relative;height:calc(100vh - 100px);height:calc(100svh - 100px);min-height:560px;max-height:980px;display:flex;align-items:flex-end;text-align:center;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 14%}
+.hero::after{content:"";position:absolute;inset:44% 0 0;background:linear-gradient(#03061f00,#03061fb8 48%,#03061f)}
+.hero div{position:relative;z-index:1;width:100%;padding:0 var(--g) clamp(32px,5vh,60px)}
+.hero p{font-size:clamp(19px,1.7vw,23px);margin:14px auto 24px;max-width:34em}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;padding:0!important}
+
+.facts{background:var(--deep);padding:8px var(--g) 44px}
+.facts ul{max-width:1000px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 40px;text-align:center}
+.facts b{display:block;font:400 34px/1.2 Anton,Impact,sans-serif;color:var(--gold)}
+
+.beers{background:var(--blue)}
+.taps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.taps img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:6px;margin-bottom:22px}
+.taps p{margin:8px 0 16px;max-width:38ch}
+.taps dl div{display:grid;grid-template-columns:112px 1fr 58px;gap:12px;align-items:center;padding:4px 0;font-weight:600}
+.taps dd.n{text-align:right;font-weight:700}
+.bar{height:10px;background:#0612a0;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold)}
+
+.maker{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--deep)}
+.maker img{width:100%;height:100%;max-height:760px;object-fit:cover;object-position:50% 30%}
+.maker div{align-self:center;padding:60px var(--g) 60px clamp(28px,5vw,90px)}
+.maker p{font-size:20px;margin-top:20px;max-width:42ch}
+
+.house{background-color:#592217;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='64'%3E%3Cpath fill='%23431810' d='M0 0h120v64H0z'/%3E%3Cg fill='%236b2c1f'%3E%3Cpath d='M2 2h56v28H2z'/%3E%3Cpath fill='%23622719' d='M62 2h56v28H62z'/%3E%3Cpath d='M32 34h56v28H32z'/%3E%3Cpath fill='%23723224' d='M0 34h28v28H0zM92 34h28v28H92z'/%3E%3C/g%3E%3C/svg%3E")}
+.house .head,.trip{background:var(--deep);padding:32px 36px;border-radius:6px}
+.wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.wall figure{background:var(--paper);color:var(--ink);border:12px solid #1b100b;box-shadow:0 12px 0 -2px #2a0d07;padding:14px 14px 18px;display:flex;flex-direction:column}
+.wall img{width:100%;flex:1;height:0;min-height:190px;object-fit:cover}
+.wall b{display:block;font:400 34px/1.1 Anton,Impact,sans-serif;color:#0a18b0;margin:16px 0 6px}
+.wall figcaption{font-size:17px;line-height:1.42}
+.wall .big{grid-column:3/5;grid-row:1/3}
+.wall .big img{min-height:420px;object-position:50% 100%}
+.wall .big b{font-size:52px}.wall .big figcaption{font-size:19px}
+.trip{margin-top:44px}
+.trip ul{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:20px}
+.trip li{border-top:3px solid var(--red);padding-top:12px}.trip strong{display:block;font-size:21px;line-height:1.25;color:var(--gold)}
+
+.star{position:relative;background:#0b1a14;display:flex;align-items:flex-end;min-height:min(86vh,800px);overflow:hidden}
+.star img{position:absolute;inset:0;width:100%;height:calc(100% - 2px);object-fit:cover;object-position:50% 22%}
+.star::after{content:"";position:absolute;inset:62% 0 -1px;background:linear-gradient(#060a3a00,#060a3ad9 62%,#060a3a)}
+.star .in{position:relative;z-index:1;width:100%;display:flex;flex-wrap:wrap;gap:8px 40px;align-items:flex-end;justify-content:space-between;padding:0 var(--g) 30px;max-width:calc(1240px + 2*var(--g))}
+.star p{font-size:20px;max-width:36ch}
+
+.menu{background:var(--navy);padding-top:56px}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px}
+.tabs button{min-height:48px;padding:8px 22px;border:2px solid #4b58e8;border-radius:6px;background:none;color:#fff;font:400 20px/1.2 Anton,Impact,sans-serif;cursor:pointer}
+.tabs button:hover{border-color:#fff}.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#22000a}
+.menu h2{margin-bottom:28px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px}
+.cards img{width:100%;aspect-ratio:16/13;object-fit:cover;border-radius:6px;margin-bottom:14px}
+.it{display:grid;grid-template-columns:1fr auto;gap:2px 18px;align-content:start}
+.it img{grid-column:1/-1}
+.it strong{font-size:22px;line-height:1.25}.it span{font-weight:700;font-size:22px;line-height:1.25;color:var(--gold);white-space:nowrap}
+.it small{grid-column:1/-1;font-size:17px;color:var(--soft);max-width:52ch}
+.list{columns:2;column-gap:56px;margin-top:34px}
+.list .it{break-inside:avoid;padding:14px 0;border-bottom:1px solid #2b34a0}
+.note{font-size:16px;color:var(--soft);margin-top:26px}
+
+.place{background:var(--deep)}
+.mosaic{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:300px 300px;gap:14px}
+.mosaic figure{position:relative;overflow:hidden;border-radius:6px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figure:nth-child(2),.mosaic figure:nth-child(3){grid-row:1/3}
+.mosaic figure:nth-child(4){grid-column:1;grid-row:2}
+.mosaic figcaption{position:absolute;inset:auto 0 0;padding:40px 18px 12px;background:linear-gradient(#03061f00,#03061fe6);font-weight:600}
+
+.visit{background:var(--gold);color:var(--ink)}
+.visit .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 72px;align-items:start}
+.visit dl{margin-top:26px}.visit dt{font-weight:700}.visit dd{margin-bottom:18px;font-size:21px}
+form{background:var(--navy);color:#fff;border-radius:8px;padding:32px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+form h3,form .btn,form p,form .full{grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:600}
+input,select{width:100%;min-height:50px;padding:8px 14px;border:2px solid #4b58e8;border-radius:6px;background:var(--deep);color:#fff;font:500 18px 'Zilla Slab',serif}
+form p{font-size:16px;color:var(--soft)}
+footer{background:var(--deep);padding:44px var(--g)}
+footer .in{display:flex;flex-wrap:wrap;gap:14px 36px;align-items:center}
+footer img{width:200px;height:auto;margin-right:auto}
+footer p{flex-basis:100%;font-size:16px;color:var(--soft);margin-top:10px}
+footer a{display:inline-block;padding:10px 0}
+
+@media(max-width:960px){
+ .wall{grid-template-columns:repeat(2,minmax(0,1fr))}.wall .big{grid-column:1/-1;grid-row:auto;order:1}.wall .big img{flex:none;height:auto;min-height:0;aspect-ratio:1/1.1}
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mosaic{grid-template-columns:1fr 1fr;grid-template-rows:none}.mosaic figure:nth-child(n){grid-area:auto;aspect-ratio:4/5}
+ .trip ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ header nav{display:none}
+ .head,.visit .in,.maker{grid-template-columns:minmax(0,1fr)}
+ .hero img{object-position:50% 0}.hero{max-height:780px}
+ .taps{grid-template-columns:minmax(0,1fr);gap:52px}
+ .maker img{aspect-ratio:1/1;height:auto}.maker div{padding:40px var(--g) 56px}
+ .list{columns:1}.house .head,.trip{padding:26px 22px}
+ .star{min-height:560px}
+ .facts ul{gap:12px}.facts b{font-size:26px}.facts li{font-size:16px;line-height:1.35}
+}
+@media(max-width:520px){
+ form{grid-template-columns:minmax(0,1fr);padding:24px 20px}.acts .btn{width:100%}
+ .wall{gap:16px}.wall figure{border-width:8px;padding:8px 8px 12px}.wall b{font-size:27px;margin-top:10px}.wall figcaption{font-size:16px}
+ .cards{gap:28px 14px}.cards .it{grid-template-columns:minmax(0,1fr)}.cards strong,.cards .it span{font-size:20px}.cards small{font-size:16px}
+ .mosaic{gap:10px}.mosaic figcaption{padding:30px 12px 10px;font-size:16px;line-height:1.25}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<p class="demo">Demonstração de site. Não é o site oficial da Flügel.</p>
+<header><div class="in">
+ <a class="logo" href="#topo"><img src="fotos/logo.webp" width="654" height="274" alt="Flügel Cervejaria, início"></a>
+ <nav aria-label="Principal"><a href="#cervejas">Cervejas</a><a href="#casa">História</a><a href="#cardapio">Cardápio</a><a href="#ambiente">Ambiente</a></nav>
+ <a class="btn" href="#reserva">Reservar mesa</a>
+</div></header>
+
+<main id="topo">
+<section class="hero">
+ <picture><source media="(max-width:760px)" srcset="fotos/balcao-m.webp"><img src="fotos/balcao.webp" alt="Balcão central da Flügel, em madeira, com luminárias acesas, plantas pendentes e os tanques de cerveja ao fundo" fetchpriority="high"></picture>
+ <div><h1>Artesanal do zero ao final</h1>
+ <p>Cerveja própria, pão da casa e burger na grelha, em Mamborê.</p>
+ <div class="acts"><a class="btn" href="#reserva">Reservar mesa</a><a class="btn line" href="#cardapio">Ver o cardápio</a></div></div>
+</section>
+<section class="facts" aria-label="Resumo"><ul>
+ <li><b>4,8 no Google</b>em 145 avaliações</li>
+ <li><b>Desde 2015</b>fazendo cerveja aqui</li>
+ <li><b id="now">Quarta a sábado</b>a partir das 18h30</li>
+</ul></section>
+
+<section class="band beers" id="cervejas"><div class="in">
+ <div class="head"><h2>Feitas aqui, servidas aqui</h2><p>Cerveja forte não é cerveja amarga, e escura não quer dizer pesada. Tire a dúvida no balcão.</p></div>
+ <div class="taps" id="taps"></div>
+</div></section>
+
+<section class="maker">
+ <img loading="lazy" src="fotos/cervejeiro.webp" alt="Cervejeiro da Flügel sorrindo, com um copo de cerveja em cada mão, na frente dos tanques">
+ <div><h2>Do tanque para a sua mão</h2><p>Repare na janela atrás do balcão: é ali que ficam os tanques. A receita é pensada, brassada e servida debaixo do mesmo teto.</p><p>Ficou entre dois copos? Pergunte para quem faz.</p></div>
+</section>
+
+<section class="band house" id="casa"><div class="in">
+ <div class="head"><h2>Uma casa de 1974, restaurada por nós</h2><p>Ela foi moradia passageira da família. Desenhamos o projeto, soldamos as ferragens, pintamos as paredes e aprendemos a cozinhar.</p></div>
+ <div class="wall">
+  <figure><img loading="lazy" src="fotos/tanques.webp" alt="Primeiros equipamentos de inox da cervejaria"><figcaption><b>2016</b>Um ano depois das primeiras receitas, chegam os equipamentos de inox.</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/casa-antes.webp" alt="Casa de madeira antiga antes da restauração, com tábuas empilhadas na frente"><figcaption><b>Abril de 2018</b>A casa como estava, com as tábuas antigas empilhadas no quintal.</figcaption></figure>
+  <figure class="big"><img loading="lazy" src="fotos/casa-hoje.webp" alt="Fachada da Flügel restaurada, com um Fusca azul estacionado na frente"><figcaption><b>A Flügel é daqui</b>E aqui é a nossa casa. Pode entrar.</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/obra.webp" alt="Casa em obras, com terra vermelha na frente"><figcaption><b>Maio de 2018</b>Parede por parede, na terra vermelha de Mamborê.</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/nuremberg.webp" alt="Pessoa de costas com a camisa da Flügel em Nuremberg, na Alemanha"><figcaption><b>2019</b>A asa pousa em Nuremberg. Flügel, em alemão, é “asa”.</figcaption></figure>
+ </div>
+ <div class="trip"><h3>O que trouxemos na mala</h3><ul>
+  <li><strong>Alemanha</strong>o garden</li><li><strong>Inglaterra</strong>as cores dos pubs</li><li><strong>Estados Unidos</strong>o bar central</li><li><strong>Nova Zelândia</strong>a batata e o ketchup</li><li><strong>México</strong>a guacamole e os churros</li>
+ </ul></div>
+</div></section>
+
+<section class="star">
+ <img loading="lazy" src="fotos/x-farofa-grande.webp" alt="Burger coberto de molho cheddar e farofa de bacon">
+ <div class="in"><h2>X-Farofa, sem economia</h2><p>Blend na grelha, molho cheddar e farofa de bacon no brioche.</p></div>
+</section>
+<section class="band menu" id="cardapio"><div class="in">
+ <h2>Cardápio</h2>
+ <div class="tabs" id="tabs" role="group" aria-label="Seções do cardápio"></div>
+ <div id="menu"></div>
+ <p class="note">Itens sazonais dependem de disponibilidade. Preços sujeitos a alteração.</p>
+</div></section>
+
+<section class="band place" id="ambiente"><div class="in">
+ <div class="head"><h2>Escolha o seu canto</h2><p>Balcão, sofá de couro ou mesa com pelego para as noites frias. Nas paredes, fotos antigas em preto e branco.</p></div>
+ <div class="mosaic">
+  <figure><img loading="lazy" src="fotos/salao.webp" alt="Salão com parede de tijolo, quadros e cadeiras cobertas com pelego"><figcaption>O salão</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/quadros.webp" alt="Sofá de couro e mesa de madeira maciça ao lado da parede de quadros"><figcaption>O sofá de couro</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/fachada.webp" alt="Fachada de madeira iluminada ao anoitecer, com flores em primeiro plano"><figcaption>A chegada, ao anoitecer</figcaption></figure>
+  <figure><img loading="lazy" src="fotos/garden.webp" alt="Mesa da área coberta à noite, com bancos forrados de pelego"><figcaption>Noite fria, banco quente</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="band visit" id="reserva"><div class="in">
+ <div><h2>Guarde seu lugar</h2>
+  <dl><dt>Onde</dt><dd>Av. Augusto Mendes dos Santos, 386<br>Centro, Mamborê, PR<br><a href="https://www.google.com/maps/search/?api=1&amp;query=Fl%C3%BCgel+Cervejaria+Mambor%C3%AA+PR" target="_blank" rel="noopener">Como chegar</a></dd>
+  <dt>Quando</dt><dd>Quarta a sábado, a partir das 18h30<br>Reservas até 20h30</dd>
+  <dt>Para levar</dt><dd><a href="https://wa.me/5544997018926" target="_blank" rel="noopener">Peça pelo WhatsApp (44) 99701-8926</a></dd></dl>
+ </div>
+ <form id="form">
+  <h3>Reserva</h3>
+  <label class="full" for="nome">Seu nome<input id="nome" required autocomplete="name"></label>
+  <label class="full" for="dia">Dia<select id="dia"></select></label>
+  <label for="hora">Chegada<select id="hora"><option>18h30<option>19h<option selected>19h30<option>20h<option>20h30</select></label>
+  <label for="qtd">Pessoas<input id="qtd" type="number" min="1" max="40" value="4" required></label>
+  <button class="btn">Continuar no WhatsApp</button>
+  <p>A mensagem abre pronta, é só enviar. A mesa fica reservada depois da nossa confirmação.</p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="in"><img src="fotos/logo.webp" width="654" height="274" alt="Flügel Cervejaria">
+ <a href="https://www.instagram.com/flugelcervejaria/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/flugelcervejaria/" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/5544997018926" target="_blank" rel="noopener">WhatsApp</a>
+ <p>Beba com moderação. Venda proibida para menores de 18 anos.<br>Prévia de apresentação, ainda não é o site oficial. Fotos dos perfis da Flügel no Instagram e no Google. Cardápio publicado no início de 2026 e nota do Google em dezembro de 2026.</p>
+</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id),F=n=>'fotos/'+n+'.webp';
+const num=n=>n.toLocaleString('pt-BR',{minimumFractionDigits:1});
+const row=(l,v,max,u)=>`<div><dt>${l}</dt><dd class="bar"><i style="width:${v/max*100}%"></i></dd><dd class="n">${num(v)}${u}</dd></div>`;
+$('taps').innerHTML=[
+ {n:'Jack Brown',f:'jack-brown',a:'Copo de cerveja escura Jack Brown sobre mesa de madeira',t:'Escura, de corpo leve, com notas de tostado. Passa meses em carvalho de barris de Jack Daniel’s e chega refrescante à boca.',abv:4.6,ibu:25.2},
+ {n:'Black Rye IPA',f:'black-rye',a:'Copo de cerveja preta Black Rye IPA',t:'Escura e encorpada, com tosta e chocolate amargo. O centeio deixa o amargor aveludado e o final, seco.',abv:11.3,ibu:70.6},
+ {n:'As claras da casa',f:'claras',a:'Caneca e copo de cerveja clara da Flügel',t:'Douradas e fáceis de beber, como a nossa Kölsch, que também entra no Kolsch Mule. Pergunte o que está nas torneiras hoje.'}
+].map(b=>`<article><img loading="lazy" src="${F(b.f)}" alt="${b.a}"><h3>${b.n}</h3><p>${b.t}</p>${b.abv?`<dl>${row('Álcool',b.abv,12,'%')}${row('Amargor (IBU)',b.ibu,80,'')}</dl>`:''}</article>`).join('');
+
+const ac='Com salada Caesar e farofa de alho';
+const menu={
+Burgers:[['X-Costela',45,'Sazonal. Pão d’água, costela defumada no pit smoker, maionese defumada e coleslaw','x-costela'],['X-Picado',45,'Sazonal. Brioche, tiras de patinho de Wagyu ou filé mignon, molho gorgonzola e picles','x-picado'],['Tex-Mex',46,'Brioche, blend na grelha, jalapeño em conserva, molho cheddar e Doritos','tex-mex'],['X-Farofa',39,'Brioche, blend na grelha, molho cheddar, molho verde e farofa de bacon','x-farofa'],['X-Escuro',39,'Pão australiano, blend na grelha, cheddar, cebola caramelizada e molho verde','x-escuro'],['Simples',39,'Brioche, blend na grelha, cheddar, picles, molho verde, ketchup e mostarda','simples'],['Duplo especial',46,'Brioche, dois blends na grelha, cheddar, molho verde, ketchup e mostarda'],['X-Burger',39,'Brioche, blend na grelha, cheddar, bacon em tiras, molho verde, ketchup e mostarda'],['X-Salada',39,'Pão d’água, blend na chapa, cheddar, alface, tomate, cebola e molho verde'],['Smoked smash burger',25,'Brioche, blend na chapa, cheddar e maionese defumada']],
+Porções:[['Torresmo',25,'','torresmo'],['Coxinha de costela',49,'','coxinha'],['Dadinho de tapioca',37,'Com geleia de abacaxi com pimenta','dadinho'],['Buffalo wings',49,'','buffalo'],['Guacamole e nachos',49,'Sazonal','guacamole'],['Tirinhas de panceta',39],['Fritas',39,'Cheddar e farofa de bacon por mais R$ 12'],['Polentinha',29],['Tulipinha',35],['Bolinho de linguiça',39,'Sazonal'],['Ovos de codorna',28],['Salame',25],['Azeitona',17]],
+'Quase janta':[['Rib-eye steak',50,ac],['Assado de tiras',50,ac],['Linguiça',50,ac],['Frango grelhado',30,ac]],
+Drinks:[['Kolsch Mule',40,'Vodka, limão, gengibre, Sprite e um toque da nossa Kölsch, com espuma de gengibre','mule'],['Caipiloska',35,'Néctar de abacaxi e a polpa desidratada, com vodka','caipiloska'],['Caipira Caipira',45,'Rapadura, melado de cana, limão-siciliano e vodka'],['Da Rafa',35,'Vinho branco, uva verde, maçã verde e espuma de gengibre'],['Jackaxi',29,'Jack de maçã verde, calda de abacaxi e limão'],['Lemon 43',38,'Licor 43, limão e Sprite'],['Gin tropical',40],['Gin tônica',35],['Aperol spritz',29],['Jägerbomb',40]],
+Sobremesas:[['Churros mexicanos',0,'Crocantes, com molho para mergulhar','churros'],['Gelato de cerveja e petit gâteau',35]]};
+const item=([n,p,d,f])=>`<div class="it">${f?`<img loading="lazy" src="${F(f)}" alt="">`:''}<strong>${n}</strong><span>${p?'R$ '+p:'Consulte'}</span>${d?`<small>${d}</small>`:''}</div>`;
+const show=k=>{
+ $('tabs').innerHTML=Object.keys(menu).map(t=>`<button type="button" aria-pressed="${t==k}">${t}</button>`).join('');
+ const a=menu[k].filter(i=>i[3]),b=menu[k].filter(i=>!i[3]);
+ $('menu').innerHTML=(a.length?`<div class="cards">${a.map(item).join('')}</div>`:'')+`<div class="list"${a.length?'':' style="margin-top:0"'}>${b.map(item).join('')}</div>`;
+};
+$('tabs').onclick=e=>{const b=e.target.closest('button');if(b){const k=b.textContent;show(k);[...$('tabs').children].find(x=>x.textContent==k).focus({preventScroll:true})}};
+show('Burgers');
+
+// Dias de funcionamento no horário de Mamborê
+const p=Object.fromEntries(new Intl.DateTimeFormat('en-CA',{timeZone:'America/Sao_Paulo',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,+x.value]));
+const mins=p.hour*60+p.minute,days=[];
+for(let i=0;days.length<8;i++){const d=new Date(p.year,p.month-1,p.day+i);if(d.getDay()>2&&!(i==0&&mins>1230))days.push([i,d])}
+const full=d=>d.toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+$('dia').innerHTML=days.map(([i,d])=>`<option value="${full(d)}">${i==0?'Hoje, ':i==1?'Amanhã, ':''}${full(d)}</option>`).join('');
+if(new Date(p.year,p.month-1,p.day).getDay()>2)$('now').textContent='Hoje tem Flügel';
+$('form').onsubmit=e=>{e.preventDefault();
+ const m=`Olá! Quero reservar uma mesa na Flügel.\nNome: ${$('nome').value.trim()}\nDia: ${$('dia').value}\nChegada: ${$('hora').value}\nPessoas: ${$('qtd').value}`;
+ window.open('https://wa.me/5544997018926?text='+encodeURIComponent(m),'_blank','noopener')};
+}
+</script>
+</body>
+</html>
